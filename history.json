@@ -1,0 +1,128 @@
+[
+  {
+    "id": "000fdb3fb3844bf481c579f2e3f103b0",
+    "created_at": "2026-06-08T15:46:11+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 40,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_3c5d2973d18c40f8926836a533c65c3e.mp3"
+  },
+  {
+    "id": "c038e058f5a548ab81cdc8ef0b1cfd54",
+    "created_at": "2026-06-08T15:45:58+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 25,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_53e757db2eb34b8d8dae2767f36b1c15.mp3"
+  },
+  {
+    "id": "a935bf47f18147258cabe044dd1ff30a",
+    "created_at": "2026-06-08T15:45:48+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 19,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_1122755cb2364f04b7a561674a98af79.mp3"
+  },
+  {
+    "id": "2dcacaee54d545fd81981ebce8084686",
+    "created_at": "2026-06-08T15:45:37+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 13,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_2d8e2fd35914424681d4a8b74b873e89.mp3"
+  },
+  {
+    "id": "3496ba03f4ad4ff889399aeb01419553",
+    "created_at": "2026-06-08T15:45:26+07:00",
+    "model": "tts-1",
+    "speed": 0.61,
+    "character_count": 13,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_4f5423849553476aa77d2c90397b9e3c.mp3"
+  },
+  {
+    "id": "490c42cefbfe45479689582d2c9c6d9b",
+    "created_at": "2026-06-08T15:45:19+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 13,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_3729eedb5183464981eb2c17830d6e3a.mp3"
+  },
+  {
+    "id": "e8b4a49e8db9420cab732c4e0a6d9f18",
+    "created_at": "2026-06-08T15:45:04+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 13,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_96d4f89d1f29429f99af227a01c82eb3.mp3"
+  },
+  {
+    "id": "29dac1b6e26843a69ac40d039680e941",
+    "created_at": "2026-06-08T15:43:48+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 19,
+    "status": "Đã lưu",
+    "file_path": "C:\\Users\\trauv\\Downloads\\tts_20260608_154351.mp3"
+  },
+  {
+    "id": "2c16818eefb448c584649be422acddad",
+    "created_at": "2026-06-08T15:43:05+07:00",
+    "model": "tts-1",
+    "speed": 1.01,
+    "character_count": 42,
+    "status": "Đã lưu",
+    "file_path": "C:\\Users\\trauv\\Downloads\\tts_20260608_154322.mp3"
+  },
+  {
+    "id": "161f8ebfda854e94902f9038af356eef",
+    "created_at": "2026-06-08T15:42:39+07:00",
+    "model": "tts-1",
+    "speed": 2.67,
+    "character_count": 42,
+    "status": "Đã lưu",
+    "file_path": "C:\\Users\\trauv\\Downloads\\tts_20260608_154244.mp3"
+  },
+  {
+    "id": "f211436d68724d66bc7f421126ad0d29",
+    "created_at": "2026-06-08T15:41:30+07:00",
+    "model": "tts-1",
+    "speed": 2.67,
+    "character_count": 3771,
+    "status": "Đã lưu",
+    "file_path": "C:\\Users\\trauv\\Downloads\\tts_20260608_154208.mp3"
+  },
+  {
+    "id": "d8acba9f49914a1d9cf361d8c7a61a68",
+    "created_at": "2026-06-08T15:40:40+07:00",
+    "model": "tts-1",
+    "speed": 2.67,
+    "character_count": 3771,
+    "status": "Đã tạo",
+    "file_path": "C:\\Users\\trauv\\OneDrive\\Máy tính\\NVK\\Projects\\TextToSpeech\\temp\\tts_056097f063744560a7c340b428205702.mp3"
+  },
+  {
+    "id": "bfeb31c3d1c74bbb8a87ee5769698ec5",
+    "created_at": "2026-06-08T15:34:29+07:00",
+    "model": "tts-1",
+    "speed": 1.0,
+    "character_count": 3771,
+    "status": "Đã lưu",
+    "file_path": "C:\\Users\\trauv\\Downloads\\tts_20260608_153505.mp3"
+  },
+  {
+    "id": "24e208e3af79425f9e4ffa832923d84b",
+    "created_at": "2026-06-08T15:31:48+07:00",
+    "model": "tts-1",
+    "speed": 1.0,
+    "character_count": 3771,
+    "status": "Thất bại",
+    "file_path": ""
+  }
+]
